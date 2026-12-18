@@ -1,0 +1,10 @@
+# 系统与工作台文件
+.DS_Store
+.workbuddy/
+*.miora
+
+# 第三方参考素材（Claude artifact 导出，仅本地参考）
+demo.html
+
+# 本地验收截图
+*.png
